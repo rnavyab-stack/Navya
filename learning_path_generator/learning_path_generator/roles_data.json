@@ -1,0 +1,32 @@
+{
+  "Data Scientist": {
+    "required_skills": ["Python", "SQL", "Statistics", "Machine Learning", "Data Visualization"],
+    "courses": {
+      "Python": "Python for Beginners - Coursera",
+      "SQL": "SQL Basics - Udemy",
+      "Statistics": "Statistics Fundamentals - Khan Academy",
+      "Machine Learning": "Intro to Machine Learning - Coursera",
+      "Data Visualization": "Matplotlib/Tableau Basics - YouTube"
+    }
+  },
+  "Web Developer": {
+    "required_skills": ["HTML", "CSS", "JavaScript", "React", "Node.js"],
+    "courses": {
+      "HTML": "HTML Basics - FreeCodeCamp",
+      "CSS": "CSS Fundamentals - FreeCodeCamp",
+      "JavaScript": "JavaScript for Beginners - Udemy",
+      "React": "React Basics - Scrimba",
+      "Node.js": "Node.js Essentials - Coursera"
+    }
+  },
+  "AI Engineer": {
+    "required_skills": ["Python", "Machine Learning", "Deep Learning", "NLP", "Transformers"],
+    "courses": {
+      "Python": "Python for Beginners - Coursera",
+      "Machine Learning": "ML Basics - Coursera",
+      "Deep Learning": "Deep Learning Specialization",
+      "NLP": "Natural Language Processing Basics",
+      "Transformers": "Transformers and LLM Intro"
+    }
+  }
+}
